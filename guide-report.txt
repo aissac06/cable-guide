@@ -1,115 +1,115 @@
-   2  ABC 2 Baltimore              us-locals: WMAR-DT.us_locals1   now: Good Morning America
-   5  FOX 5 DC                     us-locals: WTTG-DT.us_locals1   now: Fox 5 Morning News Sunday
+   2  ABC 2 Baltimore              us-locals: WMAR-DT.us_locals1   now: Live: Women's College Basketball
+   5  FOX 5 DC                     us-locals: WTTG-DT.us_locals1   now: Live: NFL Football
    6  Montgomery Channel           NOT FOUND
-   7  ABC 7 DC                     us-locals: WJLA-DT.us_locals1   now: Good Morning America
-  11  NBC 11 Baltimore             us-locals: WBAL-DT.us_locals1   now: Sunday Today With Willie Geist
-  13  CBS News Baltimore           pluto: 60f75919718aed0007250d7a   now: WJZ News 8am
+   7  ABC 7 DC                     us-locals: WJLA-DT.us_locals1   now: Live: Women's College Basketball
+  11  NBC 11 Baltimore             us-locals: WBAL-DT.us_locals1   now: Live: Premier League Soccer
+  13  CBS News Baltimore           pluto: 60f75919718aed0007250d7a   now: Latest Baltimore News & Headlines
   16  DC Network                   NOT FOUND
   19  Access 19                    NOT FOUND
-  22  Create (MPT)                 us: Create.us2   now: Classical Stretch: By Essentrics
-  23  ION Plus                     tvinsider: ion-plus   now: Leverage: Redemption
+  22  Create (MPT)                 us: Create.us2   now: Fresh Glass
+  23  ION Plus                     tvinsider: ion-plus   now: Criminal Minds
   24  Grit Xtra                    NOT FOUND
-  25  Bounce XL                    pluto: 6176fd25e83a5f0007a464c9   now: In the Heat of the Night
-  27  Charge!                      us: CHARGE!.us2   now: Amazing Facts With Doug Batchelor
-  28  Comet                        us: Comet.us2   now: The Key of David
-  30  The Weather Channel          us: The.Weather.Channel.HD.us2   now: America's Weekend Headquarters
-  31  CNN                          us: CNN.HD.us2   now: Inside Politics With Manu Raju
-  32  CNN HD                       us: CNN.HD.us2   now: Inside Politics With Manu Raju
-  33  CNN Originals                pluto: 66e0b4536ad04d0008fff4b2   now: Stanley Tucci: Searching For Italy
-  34  Fox News                     us: Fox.News.Channel.HD.us2   now: Live: Fox & Friends Weekend
-  35  CNBC                         us: CNBC.HD.us2   now: The Fine Art Auction - Live!
-  36  Fox Business                 us: Fox.Business.HD.us2   now: Live: Weather Command Weekend
-  37  ABC News Live                us: ABC.News.Live.us2   now: ABC News Live Weekend
-  38  NBC News NOW                 pluto: 5df97894467dfa00091c873c   now: Dateline NBC
+  25  Bounce XL                    pluto: 6176fd25e83a5f0007a464c9   now: Saints & Sinners
+  27  Charge!                      us: CHARGE!.us2   now: Homicide: Life on the Street
+  28  Comet                        us: Comet.us2   now: Friday the 13th: The Series
+  30  The Weather Channel          us: The.Weather.Channel.HD.us2   now: Pattrn
+  31  CNN                          us: CNN.HD.us2   now: Fareed Zakaria GPS
+  32  CNN HD                       us: CNN.HD.us2   now: Fareed Zakaria GPS
+  33  CNN Originals                pluto: 66e0b4536ad04d0008fff4b2   now: Anthony Bourdain: Parts Unknown
+  34  Fox News                     us: Fox.News.Channel.HD.us2   now: Fox News Live
+  35  CNBC                         us: CNBC.HD.us2   now: Rare 1920's Silver
+  36  Fox Business                 us: Fox.Business.HD.us2   now: Jewish Jesus
+  37  ABC News Live                us: ABC.News.Live.us2   now: ABC News Live Weekend: Sunday
+  38  NBC News NOW                 pluto: 5df97894467dfa00091c873c   now: Meet the Press
   39  CBS News 24/7                pluto: 5a6b92f6e22a617379789618   now: CBS News Sunday Morning
-  40  Scripps News                 us: Scripps.News.us2   now: Xploration Awesome Planet
-  41  Newsmax                      us: Newsmax.TV.HD.us2   now: Live: Wake Up America Weekend
+  40  Scripps News                 us: Scripps.News.us2   now: Caught On... Clips
+  41  Newsmax                      us: Newsmax.TV.HD.us2   now: Live: Sunday Agenda
   42  Bloomberg Originals          NOT FOUND
   43  USA Today                    NOT FOUND
-  44  Court TV                     us: Court.TV.us2   now: Corrupt Crimes
-  45  FOX 45 Baltimore             us-locals: WBFF-DT.us_locals1   now: Fox 45 Morning Edition
-  46  USA Network                  us: USA.Network.HD.us2   now: Live: Premier League Mornings
-  47  TBS                          us: TBS.HD.us2   now: The Office
-  48  TBS West                     us: TBS.HD.(Pacific).us2   now: Foul Play With Anthony Davis
-  49  TNT                          us: TNT.HD.us2   now: FBI
+  44  Court TV                     us: Court.TV.us2   now: Someone They Knew With Tamron Hall
+  45  FOX 45 Baltimore             us-locals: WBFF-DT.us_locals1   now: Live: NFL Football
+  46  USA Network                  us: USA.Network.HD.us2   now: Law & Order: Special Victims Unit
+  47  TBS                          us: TBS.HD.us2   now: Friends
+  48  TBS West                     us: TBS.HD.(Pacific).us2   now: The Office
+  49  TNT                          us: TNT.HD.us2   now: Beetlejuice Beetlejuice
   50  TNT West                     us: TNT.HD.(Pacific).us2   now: FBI
   51  TNT International            NOT FOUND
-  52  FX                           us: FX.HD.us2   now: Almost Christmas
-  53  SYFY                         us: Syfy.HD.us2   now: The Twilight Zone
-  54  AMC                          us: AMC.HD.us2   now: Red One
-  55  Stories by AMC               us: Stories.by.AMC.us2   now: A Discovery of Witches
-  56  A&E                          us: A.and.E.HD.East.us2   now: Alaska State Troopers
-  57  Bravo                        us: Bravo.HD.us2   now: The Real Housewives of Salt Lake City
-  58  E!                           us: E!.Entertainment.Television.HD.us2   now: Two and a Half Men
-  59  Lifetime Movies              us: LMN.HD.us2   now: My Diary of Lies
+  52  FX                           us: FX.HD.us2   now: Die Hard 2
+  53  SYFY                         us: Syfy.HD.us2   now: Snowpiercer
+  54  AMC                          us: AMC.HD.us2   now: National Lampoon's Vacation
+  55  Stories by AMC               us: Stories.by.AMC.us2   now: Mayfair Witches
+  56  A&E                          us: A.and.E.HD.East.us2   now: Killer Investigations
+  57  Bravo                        us: Bravo.HD.us2   now: Small Town Trouble: Texas
+  58  E!                           us: E!.Entertainment.Television.HD.us2   now: Two Weeks Notice
+  59  Lifetime Movies              us: LMN.HD.us2   now: The Wrong High School Sweetheart
   60  Hallmark Movies & More       NOT FOUND
-  61  OWN                          us: Oprah.Winfrey.Network.HD.us2   now: Love and Marriage: Huntsville
-  62  Paramount Network            us: Paramount.Network.HD.us2   now: Everybody Loves Raymond
-  63  Comedy Central               pluto: 5ca671f215a62078d2ec0abf   now: Workaholics
-  64  TV Land Sitcoms              pluto: 5c2d64ffbdf11b71587184b8   now: Hot in Cleveland
-  65  BET                          pluto: 5ca670f6593a5d78f0e85aed   now: Nothing Even Matters
-  66  MTV                          pluto: 5ca672f515a62078d2ec0ad2   now: Laguna Beach
-  67  MTV (2nd feed)               tvinsider: mtv   now: Bad Santa 2
-  68  MTV2                         tvinsider: mtv2   now: Love & Hip Hop: Atlanta
+  61  OWN                          us: Oprah.Winfrey.Network.HD.us2   now: House Hunters
+  62  Paramount Network            us: Paramount.Network.HD.us2   now: The Lord of the Rings: The Return of the King
+  63  Comedy Central               pluto: 5ca671f215a62078d2ec0abf   now: Beavis and Butt-Head
+  64  TV Land Sitcoms              pluto: 5c2d64ffbdf11b71587184b8   now: The Steve Harvey Show
+  65  BET                          pluto: 5ca670f6593a5d78f0e85aed   now: The Game
+  66  MTV                          pluto: 5ca672f515a62078d2ec0ad2   now: The Hills
+  67  MTV (2nd feed)               tvinsider: mtv   now: The Big Bang Theory
+  68  MTV2                         tvinsider: mtv2   now: Braveheart
   69  MTV Live                     us: MTVLIVE.us2   now: Epic.Awesome.Videos
   70  MTV Biggest Pop              pluto: 5d14fd1a252d35decbc4080c   now: Biggest Pop Hits
   71  CMT                          pluto: 5f68f53eb1e5800007390bf8   now: CMT Equal Play
-  72  Game Show Central            pluto: 5e54187aae660e00093561d6   now: Minute to Win It
+  72  Game Show Central            pluto: 5e54187aae660e00093561d6   now: Catch 21
   73  Reelz                        tvinsider: reelz   now: Friends Speak
-  74  TCM                          us: Turner.Classic.Movies.HD.us2   now: Our Vines Have Tender Grapes
-  75  Paramount Movie Channel      pluto: 5cb0cae7a461406ffe3f5213   now: Transformers: Age of Extinction
-  76  Paramount+ Picks             pluto: 5ff8c708653d080007361b14   now: NCIS
-  77  Discovery Channel            us: Discovery.Channel.HD.us2   now: Guided: The Reel Story of Louisiana Guides
+  74  TCM                          us: Turner.Classic.Movies.HD.us2   now: The Thin Man
+  75  Paramount Movie Channel      pluto: 5cb0cae7a461406ffe3f5213   now: Congo
+  76  Paramount+ Picks             pluto: 5ff8c708653d080007361b14   now: Hot in Cleveland
+  77  Discovery Channel            us: Discovery.Channel.HD.us2   now: Naked and Afraid
   78  Animal Planet                us: Animal.Planet.HD.us2   now: Lone Star Law
-  79  History                      us: History.HD.us2   now: The Toys That Built America
-  80  History (2nd feed)           pluto: 5a4d35dfa5c02e717a234f86   now: 20th Century with Mike Wallace
-  81  National Geographic          us: National.Geographic.HD.us2   now: Paid Programming
-  82  National Geographic East     us: National.Geographic.HD.us2   now: Paid Programming
-  83  Nat Geo Wild                 us: National.Geographic.Wild.HD.us2   now: National Parks: USA
-  84  Smithsonian Channel          pluto: 5f21ea08007a49000762d349   now: Alaska Aircrash Investigations
-  85  Investigation Discovery      us: Investigation.Discovery.HD.us2   now: On the Case With Paula Zahn
-  86  HGTV                         tvinsider: hgtv   now: Home Town
-  87  Food Network                 us: Food.Network.HD.us2   now: The Pioneer Woman
-  88  Cooking Channel              us: Cooking.Channel.HD.us2   now: The Best Thing I Ever Ate
+  79  History                      us: History.HD.us2   now: American Pickers
+  80  History (2nd feed)           pluto: 5a4d35dfa5c02e717a234f86   now: Hitler's Children
+  81  National Geographic          us: National.Geographic.HD.us2   now: Drugs, Inc.: The Fix
+  82  National Geographic East     us: National.Geographic.HD.us2   now: Drugs, Inc.: The Fix
+  83  Nat Geo Wild                 us: National.Geographic.Wild.HD.us2   now: Life Below Zero
+  84  Smithsonian Channel          pluto: 5f21ea08007a49000762d349   now: Combat Ships
+  85  Investigation Discovery      us: Investigation.Discovery.HD.us2   now: Dead of Winter
+  86  HGTV                         tvinsider: hgtv   now: Bahamas Life
+  87  Food Network                 us: Food.Network.HD.us2   now: The Kitchen
+  88  Cooking Channel              us: Cooking.Channel.HD.us2   now: Man Fire Food
   89  BBC Food                     NOT FOUND
   90  Nickelodeon                  pluto: 5ca673e0d0bd6c2689c94ce3   now: The Loud House
-  91  Nickelodeon (2nd feed)       us: Nickelodeon.HD.us2   now: PAW Patrol
+  91  Nickelodeon (2nd feed)       us: Nickelodeon.HD.us2   now: Hotel Transylvania 3: Summer Vacation
   92  Nick Jr.                     pluto: 5ca6748a37b88b269472dad9   now: Rubble & Crew
   93  Nicktoons                    us: Nicktoons.us2   now: SpongeBob SquarePants
   94  TeenNick                     us: Teen.Nick.us2   now: iCarly
-  95  Disney Junior                us: Disney.Junior.HD.us2   now: Mickey's Twice Upon a Christmas
-  96  Disney XD                    us: Disney.XD.HD.us2   now: Pokémon the Series: Indigo League
-  97  Cartoon Network              us: Cartoon.Network.HD.us2   now: Scooby-Doo, Where Are You!
-  98  Boomerang                    us: Boomerang.us2   now: Looney Tunes
- 100  ESPN                         us: ESPN.HD.us2   now: Live: SportsCenter
- 101  ESPN (2nd feed)              us: ESPN.HD.us2   now: Live: SportsCenter
- 102  ESPN2                        us: ESPN2.HD.us2   now: 30 for 30
- 103  ESPNU                        us: ESPNU.HD.us2   now: College Football
- 104  NFL Network                  us: NFL.Network.HD.us2   now: NFL Football
- 105  NFL Channel                  pluto: 5ced7d5df64be98e07ed47b6   now: NFL Pro
- 106  NBA TV                       us: NBA.TV.HD.us2   now: Full Court
- 107  MLB                          pluto: 5e66968a70f34c0007d050be   now: MLB Games of the Year
- 108  NHL Network                  us: NHL.Network.HD.us2   now: Live: NHL Hockey
- 109  Big Ten Network              us: Big.Ten.Network.HD.us2   now: The B1G Show
- 110  SEC Network                  us: SEC.Network.HD.us2   now: SEC Football Final
- 111  Tennis Channel               us: Tennis.Channel.HD.us2   now: Aces: The ATP No. 1 Club
- 112  Outdoor Channel              us: Outdoor.Channel.HD.us2   now: The One
- 120  QVC                          us: QVC.HD.us2   now: Live: Must-Have Gifts
- 121  HSN                          pluto: 5f8a02476b72230007e62b7d   now: HSN Today with Friends Weekend Edition - Good Morning Gifts
- 122  TBN                          us: Trinity.Broadcasting.Network.HD.us2   now: Steven Furtick
+  95  Disney Junior                us: Disney.Junior.HD.us2   now: Bluey
+  96  Disney XD                    us: Disney.XD.HD.us2   now: Beyblade X
+  97  Cartoon Network              us: Cartoon.Network.HD.us2   now: The Amazing World of Gumball
+  98  Boomerang                    us: Boomerang.us2   now: Codename: Kids Next Door
+ 100  ESPN                         us: ESPN.HD.us2   now: Live: WTGL Golf
+ 101  ESPN (2nd feed)              us: ESPN.HD.us2   now: Live: WTGL Golf
+ 102  ESPN2                        us: ESPN2.HD.us2   now: Live: College Basketball
+ 103  ESPNU                        us: ESPNU.HD.us2   now: Live: College Basketball
+ 104  NFL Network                  us: NFL.Network.HD.us2   now: NFL GameDay Live
+ 105  NFL Channel                  pluto: 5ced7d5df64be98e07ed47b6   now: NFL GameCenter Live
+ 106  NBA TV                       us: NBA.TV.HD.us2   now: NBA Playback
+ 107  MLB                          pluto: 5e66968a70f34c0007d050be   now: World Series Film
+ 108  NHL Network                  us: NHL.Network.HD.us2   now: Hockey
+ 109  Big Ten Network              us: Big.Ten.Network.HD.us2   now: Live: College Basketball
+ 110  SEC Network                  us: SEC.Network.HD.us2   now: Live: Women's College Basketball
+ 111  Tennis Channel               us: Tennis.Channel.HD.us2   now: Live: PPA Tour Pickleball
+ 112  Outdoor Channel              us: Outdoor.Channel.HD.us2   now: Offroad Odyssey
+ 120  QVC                          us: QVC.HD.us2   now: In the Kitchen With David
+ 121  HSN                          pluto: 5f8a02476b72230007e62b7d   now: Come on in! With Callie -- Perfect Presents
+ 122  TBN                          us: Trinity.Broadcasting.Network.HD.us2   now: PowerPoint With Jack Graham
  123  EWTN                         NOT FOUND
  124  EWTN en Español              NOT FOUND
- 200  HBO                          us: HBO.East.us2   now: C.B. Strike
- 201  HBO Hits                     us: HBO.Hits.us2   now: Happy Feet Two
- 210  Cinemax West                 us: Cinemax.HD.(Pacific).us2   now: Joker: Folie à Deux
- 211  Cinemax Hits                 us: Cinemax.Hits.us2   now: The Greatest Showman
- 212  Cinemax Classics             us: Cinemax.Classics.us2   now: Fantastic Planet
- 220  Showtime Family Zone         us: Showtime.Familyzone.HD.us2   now: The Little Prince
- 230  Starz West                   us: Starz.HD.(Pacific).us2   now: Fast Five
- 231  Starz Cinema                 us: Starz.Cinema.HD.us2   now: Youth in Oregon
- 232  Starz Comedy                 us: Starz.Comedy.HD.us2   now: The Night Before
- 233  Starz Kids & Family          tvinsider: starz-kids-family   now: The Young and Prodigious T.S. Spivet
-disney-channel  Disney Channel               us: Disney.Channel.HD.us2   now: Big City Greens
+ 200  HBO                          us: HBO.East.us2   now: April X
+ 201  HBO Hits                     us: HBO.Hits.us2   now: BlacKkKlansman
+ 210  Cinemax West                 us: Cinemax.HD.(Pacific).us2   now: Friendship
+ 211  Cinemax Hits                 us: Cinemax.Hits.us2   now: Megan Leavey
+ 212  Cinemax Classics             us: Cinemax.Classics.us2   now: Book of Shadows: Blair Witch 2
+ 220  Showtime Family Zone         us: Showtime.Familyzone.HD.us2   now: Charlotte's Web
+ 230  Starz West                   us: Starz.HD.(Pacific).us2   now: Mutiny
+ 231  Starz Cinema                 us: Starz.Cinema.HD.us2   now: Mad to Be Normal
+ 232  Starz Comedy                 us: Starz.Comedy.HD.us2   now: Ted
+ 233  Starz Kids & Family          tvinsider: starz-kids-family   now: Bart Got a Room
+disney-channel  Disney Channel               us: Disney.Channel.HD.us2   now: A Goofy Movie
 pbs-retro  PBS Retro                    roku: 34335ef32c02519d897664a78767cc59   now: Mister Rogers' Neighborhood
-pluto-90s-kids  90's Kids                    pluto: 6452c814939a590008567a3b   now: The Angry Beavers
-pluto-90s-kids-2  90s Kids TV 2                pluto: 6452c77ed3fdde00080eb3a8   now: All Grown Up
+pluto-90s-kids  90's Kids                    pluto: 6452c814939a590008567a3b   now: The Wild Thornberrys
+pluto-90s-kids-2  90s Kids TV 2                pluto: 6452c77ed3fdde00080eb3a8   now: Big Time Rush
